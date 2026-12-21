@@ -3,8 +3,24 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "enodoglobal-website.vercel.app"
+        }
+      ],
+      "destination": "https://www.enodoglobal.com/",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "enodoglobal-website.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "enodoglobal-website.vercel.app"
+        }
+      ],
       "destination": "https://www.enodoglobal.com/:path*",
       "statusCode": 301
     }
